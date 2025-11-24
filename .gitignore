@@ -1,0 +1,26 @@
+node_modules
+# Keep environment variables out of version control
+.env
+.env.test
+
+/generated/prisma
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency
+/node_modules
+/frontend/node_modules
+/backend/node_modules
+.npm
+.yarn-cache
+
+# Build outputs
+/dist
+/build
+
+# Test coverage
+coverage/
